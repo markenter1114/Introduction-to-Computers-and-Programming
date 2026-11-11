@@ -1,0 +1,12 @@
+# course survey export 2026/11/09
+# format: name id email score
+Eve 112550017 eve.lin@nycu.edu.tw 5
+Adam 112550042 adamc@gmail.com 4
+Steve 112550108 stevewu@nycu.edu.tw 3
+Mia 112550213 mia0213@yahoo.com.tw 5
+# Leo submitted twice, first one cancelled
+#Leo 112550356 leo.huang@nycu.edu.tw 1
+Leo 112550356 leo.huang@nycu.edu.tw 4
+Ken 112550401 kenny88@gmail.com 2
+Amy 112550455 amy.w@nycu.edu.tw 3
+Zoe 112550512 zoe.chen@nycu.edu.tw 5

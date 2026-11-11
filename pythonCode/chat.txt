@@ -1,0 +1,19 @@
+# LINE chat history: ICP Study Group
+# Saved on 2026/11/12 00:30
+
+2026/11/09 13:02 Alice: Did anyone start HW7 yet?
+2026/11/09 13:05 Bob: Not yet... still fighting with HW6 lol
+2026/11/09 13:06 Cindy: The TA said HW7 is about strings and files
+2026/11/09 13:10 Bob unsent a message
+2026/11/09 21:47 David: Anyone want to study at the library tomorrow?
+2026/11/09 21:50 Alice: Sure! 2F at 10:00?
+
+2026/11/10 10:03 Cindy: I'm here, seat 2F-17
+2026/11/10 10:15 David: on my way, bringing bubble tea
+2026/11/10 23:58 Bob: how do I use split() on each line of the file
+2026/11/11 00:12 Alice: Bob, split() turns a string into a list. Check the Week 9 slides
+2026/11/11 01:30 Bob: FINALLY my HW7 program runs!!! HW7 part 2 next
+2026/11/11 01:31 David joined the group
+2026/11/11 02:05 Cindy: go to sleep guys, HW7 is not due until next Monday
+2026/11/11 09:20 Eva: Hi everyone, I'm new. Is HW7 hard?
+2026/11/11 09:22 Cindy: Not too bad, just read the file line by line
