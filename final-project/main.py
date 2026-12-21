@@ -40,6 +40,11 @@ stay_time = int(input("景點最少停留時間 (分鐘): "))
 transport = input("當地交通方式 (walk/bike): ")
 max_travel_time = int(input("可接受的單程移動時間 (分鐘): "))
 
+if stay_time < 0 or max_travel_time < 0:
+    print("時間不可為負數")
+    exit()
+
+
 # 下載火車時刻表
 filename = train.download_timetable(date)
 
