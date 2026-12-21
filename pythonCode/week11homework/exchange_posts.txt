@@ -1,0 +1,20 @@
+# Campus Textbook Exchange | Bulletin board
+# type | participant_code | book_code
+WANT  | P04 | B107
+OFFER | P01 | B101
+WANT  | P03 | B101
+OFFER | P08 | B112
+WANT  | P07 | B131
+OFFER | P06 | B119
+WANT  | P02 | B101
+OFFER | P02 | B125
+
+  # Some participants repost the same offer or request.
+OFFER | P01 | B101
+WANT  | P04 | B107
+OFFER | P02 | B101
+WANT  | P05 | B107
+  OFFER | P07 | B112
+WANT|P04|B119
+WANT  | P02 | B101
+OFFER | P08 | B112

@@ -1,0 +1,20 @@
+# Campus Maker Challenge | Submission log
+# team_code | challenge_code | score
+T03 | C03 | 78
+T02 | C02 | 91
+T01 | C01 | 79
+T04 | C02 | 74
+T06 | C99 | 100
+T02 | C01 | 70
+T01 | C02 | 75
+
+  # Resubmissions can arrive with other records.
+T03 | C01 | 64
+T05 | C04 | 0
+  T01 | C01 | 84
+T03 | C03 | 80
+T02|C03|88
+T01 | C99 | 99
+T02 | C03 | 82
+T02 | C03 | 88
+T01 | C01 | 76

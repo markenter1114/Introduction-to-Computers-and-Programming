@@ -1,0 +1,8 @@
+# Campus Maker Challenge | Challenge catalog
+# challenge_code | passing_score
+C03 | 80
+C01 | 70
+C05 | 90
+
+ C04 | 0
+C02 | 75
